@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SN AI - Your Intelligent World</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  border-bottom: 1px solid #b89538;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px 65px;
+}
+
+.hero h1 {
+  color: #d4af37;
+  font-size: 43px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: #ccc;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.tag {
+  color: #d4af37;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.chat {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 22px;
+  border: 1px solid #b89538;
+  border-radius: 15px;
+  background: #111;
+}
+
+.chat h2 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #d4af37;
+  color: black;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.message {
+  margin-top: 15px;
+  color: #d4af37;
+  line-height: 1.5;
+}
+
+.features {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  color: #d4af37;
+  margin-bottom: 25px;
+}
+
+.feature {
+  border: 1px solid #705b25;
+  padding: 20px;
+  margin: 12px auto;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  border-top: 1px solid #444;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SN AI</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="tag">WELCOME TO THE FUTURE</div>
+  <h1>SN AI</h1>
+  <p>
+    Your Intelligent World.<br>
+    आपका अपना Intelligent साथी।
+  </p>
+</section>
+
+<section class="chat">
+  <h2>Ask SN AI</h2>
+  <input
+    type="text"
+    id="question"
+    placeholder="अपना सवाल यहाँ लिखें..."
+  >
+  <button onclick="askAI()">Send Message</button>
+  <div class="message" id="answer">
+    Welcome to SN AI!
+  </div>
+</section>
+
+<section class="features" id="features">
+  <h2>Our Vision</h2>
+
+  <div class="feature">
+    <h3>Artificial Intelligence</h3>
+    <p>Smarter digital experiences.</p>
+  </div>
+
+  <div class="feature">
+    <h3>Hindi + English</h3>
+    <p>Technology for everyone.</p>
+  </div>
+
+  <div class="feature">
+    <h3>One World</h3>
+    <p>One ecosystem, many possibilities.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 SN AI. All Rights Reserved.
+</footer>
+
+<script>
+function askAI() {
+  const q = document.getElementById("question").value;
+
+  if (!q.trim()) {
+    document.getElementById("answer").innerText =
+      "Please enter your question.";
+    return;
+  }
+
+  document.getElementById("answer").innerText =
+    "SN AI demo: AI service is not connected yet. Please check back soon.";
+}
+</script>
+
+</body>
+</html>
